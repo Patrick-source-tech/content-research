@@ -16,8 +16,13 @@ via the recorded commit hashes below. Re-clone commands are listed for each.
 
 - Upstream: https://github.com/NanmiCoder/NewsCrawler
 - Clone: `git clone --depth 1 https://github.com/NanmiCoder/NewsCrawler.git external/NewsCrawler`
-- Commit at install: TBD (see `../RESUME.md`)
-- Install: TBD
-- Verify: TBD
+- Commit at install: `25fb3b4a20186905f5ce38f7a7f854050d402253` (2026-08-08)
+- Install: `uv sync` inside `.claude/skills/news-extractor/` (lightweight Agent Skill path; no Docker/WebUI/MCP)
+- Verify:
+  ```bash
+  cd external/NewsCrawler/.claude/skills/news-extractor
+  uv run scripts/extract_news.py --list-platforms
+  ```
+- End-to-end test: BBC article extracted OK (`--format markdown`)
 
 See `../RESUME.md` for the authoritative session state.
