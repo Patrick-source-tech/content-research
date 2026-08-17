@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Virtual environments inside external tools
+external/**/.venv/
+external/**/venv/
+
+# External tool clones (reproducible; see external/README.md for hashes/commands)
+external/MediaCrawler/
+external/NewsCrawler/
+external/**/node_modules/
+
+# Browser / login state — NEVER commit
+external/**/browser_data/
+external/**/*_user_data_dir/
+external/**/user_data/
+external/**/cookies*.txt
+external/**/*.cookies
+browser/
+*.login_state
+.cdp_data/
+
+# Credentials / secrets
+.env
+.env.*
+*.pem
+*.key
+.netrc
+*credentials*
+*secret*
+
+# Raw scraped data / media / caches
+outputs/**/*.json
+outputs/**/*.jsonl
+outputs/**/*.csv
+outputs/**/*.xlsx
+outputs/**/*.db
+outputs/**/*.sqlite*
+outputs/**/*.png
+outputs/**/*.jpg
+outputs/**/*.jpeg
+outputs/**/*.mp4
+outputs/**/*.webm
+!outputs/**/README.md
+
+# MediaCrawler default data dirs
+data/
+external/MediaCrawler/data/
+
+# Logs / tmp
+*.log
+tmp/
+*.tmp
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
